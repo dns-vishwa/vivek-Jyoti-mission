@@ -1,0 +1,15 @@
+/* Hide internal/technical and secondary collections from the everyday sidebar
+   while keeping their /admin/collections/* routes 100% accessible by URL and Dashboard links. */
+nav a[href="/admin/collections/tickets"],
+nav a[href="/admin/collections/payments"],
+nav a[href="/admin/collections/ticket-categories"],
+nav a[href="/admin/collections/event-categories"],
+nav a[href="/admin/collections/announcements"],
+nav a[href="/admin/collections/initiatives"],
+nav a[href="/admin/collections/district-roadmap"],
+nav a[href="/admin/collections/sponsorship-categories"],
+nav a[href="/admin/collections/impact-statistics"],
+nav a[href="/admin/collections/partnership-enquiries"],
+nav a[href="/admin/collections/volunteer-applications"] {
+  display: none !important;
+}
